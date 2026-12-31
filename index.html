@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nelokha Furniture</title>
+<meta name="claude:search" content="Website for Nelokha Furniture, a maker of custom sofas and furniture. Visitors browse six models with starting prices, then choose a model, fabric, dimensions and quantity while the sofa photo changes colour, and send the order on WhatsApp. Dark photographic hero, ivory pages, deep green and brass accents. Furniture shop, sofa configurator, product customizer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Custom-made sofas and furniture, crafted for your space. Delivery across Kerala.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
+<style>
+:root{--ivory:#fdf9f5;--sand:#f1ebe2;--ink:#1b1d1a;--soft:#5a5a53;--green:#12301b;--deep:#1f2a24;--brass:#d9bb7f;--line:#ddd5ca;--serif:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:var(--ivory);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}p{margin:0}img{display:block;max-width:100%}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border:0;border-radius:5px;background:var(--brass);color:#1d1a12;font:500 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#e6cc97}.btn.g{background:var(--green);color:#fff}.btn.g:hover{background:#1d4a2a}
+:focus-visible{outline:3px solid #b98a35;outline-offset:3px}[hidden]{display:none!important}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="dye" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feColorMatrix id="mx" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8.3 8.3 0 1 1 8.4 19zM8.5 10.5h7M8.5 13.5h4.5"/></symbol></svg>
+
+<style>
+header{position:relative;z-index:3}header .in{display:flex;align-items:center;gap:24px;padding-block:16px}
+.logo{margin-right:auto;text-decoration:none;text-align:center;font:500 30px/1 'Playfair Display',Georgia,serif;letter-spacing:.02em}
+.logo small{display:block;font:500 13px/1 Inter,sans-serif;letter-spacing:.24em;margin:6px -.24em 0 0}
+nav{display:flex;gap:4px}nav a{padding:11px 13px;text-decoration:none;font-weight:500;font-size:15px;border-radius:4px}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{font-size:15px;padding:8px 18px}#menu{display:none;width:46px;height:46px;border:1px solid currentColor;border-radius:5px;background:none;color:inherit;align-items:center;justify-content:center}
+.home header{position:absolute;inset:0 0 auto;color:#fff}.home header .btn{border:1px solid #ffffff99}
+.shop header{border-bottom:1px solid var(--line)}
+@media(max-width:900px){#menu{display:flex}nav{display:none;position:absolute;top:calc(100% - 4px);left:16px;right:16px;flex-direction:column;background:#fff;color:var(--ink);border-radius:8px;padding:8px;box-shadow:0 12px 40px #0004}nav.open{display:flex}nav a{padding:13px 14px}}
+@media(max-width:480px){.logo{font-size:25px}.logo small{letter-spacing:.17em;margin-right:-.17em}header .btn span{display:none}header .btn{padding:8px 13px}header .in{gap:10px}}
+</style>
+<header><div class="in">
+<a class="logo" href="#home">NELOKHA<small>FURNITURE</small></a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#your-sofa">Customize</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+<a class="btn g wa" aria-label="WhatsApp Us"><svg class="i"><use href="#chat"/></svg><span>WhatsApp Us</span></a>
+</div></header>
+
+<main id="v-home">
+<style>
+.hero{position:relative;color:#fff;background:#14100c;min-height:clamp(520px,46vw,700px);display:flex;align-items:center;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d0a07b3,#0d0a0700 26%),linear-gradient(90deg,#120e0ae0,#120e0ab8 30%,#120e0a00 58%)}
+.hero .in{position:relative;z-index:1;width:100%;padding-top:90px;padding-bottom:40px}
+.hero h1{font-size:clamp(42px,5.6vw,76px);line-height:1.06}.hero p{font-size:clamp(17px,1.6vw,21px);margin:20px 0 30px;max-width:22em}
+@media(max-width:700px){.hero{min-height:700px;align-items:flex-start}.hero .in{padding-top:116px;margin-block:0}.hero img{height:58%;top:42%;object-position:76% 100%}.hero::after{background:linear-gradient(180deg,#14100c 42%,#14100c00 62%)}}
+</style>
+<section class="hero"><img src="img/hero.jpg" alt="Cream three-seater sofa with cushions in a warm, wood-panelled living room">
+<div class="in"><h1>Furniture that<br>fits your life.</h1><p>Custom-made sofas and furniture, crafted for your space.</p><a class="btn" href="#shop">Explore collection <span aria-hidden="true">→</span></a></div></section>
+
+<style>
+#shop{padding-block:clamp(48px,6vw,80px)}.head{text-align:center;margin-bottom:36px}.head p{color:var(--soft);margin-top:10px}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:#fff;border:1px solid #eee6dc;border-radius:8px;overflow:hidden;text-decoration:none;box-shadow:0 2px 10px #50402010;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 14px 34px #50402026;transform:translateY(-3px)}.card img{width:100%;aspect-ratio:627/338;object-fit:cover}
+.card div{padding:18px 22px 20px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:4px 12px}.card h3{font-size:22px;grid-column:1/-1}.card b{font-weight:600}.card span{color:#2b5a37;font-weight:500;font-size:15px}
+@media(max-width:860px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:560px){#grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="shop" class="in"><div class="head"><h2>Our Collection</h2><p>Beautiful designs. Premium quality. Made for you.</p></div><div id="grid"></div></section>
+
+<style>
+.why{background:var(--sand)}.why .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:36px}
+.why div div{display:flex;gap:16px}.why svg{width:36px;height:36px;color:#7b6440;stroke-width:1.2}.why b{font-weight:600}.why p{font-size:15px;color:var(--soft)}
+@media(max-width:860px){.why .in{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.why .in{grid-template-columns:1fr}}
+</style>
+<section class="why"><div class="in">
+<div><svg class="i" viewBox="0 0 24 24"><path d="M4 20l3-1L20 6l-2-2L5 17zM15 7l2 2M4 6l2-2 14 14-2 2zM8 6l-2 2M11 9l-2 2"/></svg><section><b>Custom Made</b><p>Made exactly how you want</p></section></div>
+<div><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9.500C7.500 20 4 17 4 12V6zM8.500 12l2.500 2.500 4.500-5"/></svg><section><b>Premium Quality</b><p>Best materials and craftsmanship</p></section></div>
+<div><svg class="i" viewBox="0 0 24 24"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><section><b>Free Delivery</b><p>Delivery across Kerala</p></section></div>
+<div><svg class="i" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 13h3v6H5a1 1 0 0 1-1-1zM20 13h-3v6h2a1 1 0 0 0 1-1zM19 19c0 2-3 2.500-6 2.500"/></svg><section><b>After Sales Support</b><p>We're here for you</p></section></div>
+</div></section>
+<style>.why .in>div{display:flex;gap:16px}</style>
+
+<style>
+.made{background:var(--deep);color:#fff}.made .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(48px,6vw,84px)}
+.made p{margin:18px 0 28px;color:#dfe4df;max-width:24em}
+.dim{display:grid;grid-template-columns:minmax(0,1fr) 62px;gap:12px}.dim span{position:relative;display:flex;align-items:center;justify-content:center;font-size:15px}
+.dim i{font-style:normal;background:var(--deep);padding:2px 8px;position:relative}
+.w::before,.h::before{content:"";position:absolute;border:solid #ffffffb0;border-width:0 1px}.w::before{inset:4px 0;background:linear-gradient(#ffffffb0,#ffffffb0) center/100% 1px no-repeat}
+.h::before{inset:0 26px;border-width:1px 0;background:linear-gradient(#ffffffb0,#ffffffb0) center/1px 100% no-repeat;width:12px}.dim img{width:100%}.dim .h i{padding:4px 0}
+@media(max-width:700px){.made .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="made"><div class="in"><div><h2>Custom made for your space.</h2><p>Choose your size, fabric and style. We'll build it beautifully.</p><a class="btn" href="#your-sofa">Customize now <span aria-hidden="true">→</span></a></div>
+<div class="dim"><span class="w"><i>84″ wide</i></span><span></span><img src="img/green.webp" alt="Forest green three-seater sofa"><span class="h"><i>32″</i></span></div></div></section>
+
+<style>
+#about .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(48px,6vw,84px)}
+#about img{border-radius:8px;width:100%}#about p{margin-top:18px;max-width:36em}
+#steps{list-style:none;margin:24px 0 0;padding:0}#steps li{padding:14px 0;border-top:1px solid var(--line)}#steps b{font-weight:600;display:block}#steps span{color:var(--soft)}
+@media(max-width:700px){#about .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="in"><img src="img/p6.jpg" alt="Classic carved-wood sofa set with two armchairs"><div><h2>Made to order, not off the shelf.</h2><p>Nelokha makes sofas and furniture around the room they will live in. You decide the size, the fabric and the details, and we build that piece.</p>
+<ul id="steps"><li><b>Tell us what you need</b><span>Pick a model, fabric and size, then send it on WhatsApp.</span></li><li><b>We confirm size and price</b><span>You get a final quote and delivery details in the chat.</span></li><li><b>We build and deliver</b><span>Your piece is made and delivered, free across Kerala.</span></li></ul></div></div></section>
+</main>
+
+<main id="v-sofa" hidden>
+<style>
+.crumb{padding-block:22px;font-size:15px}.crumb a{text-decoration:none}.crumb a:hover{text-decoration:underline}
+.cz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"pic form" "sum form";grid-template-rows:auto 1fr;gap:32px clamp(24px,3vw,40px);padding-bottom:72px;align-items:start}
+.pic{grid-area:pic}#stage{position:relative;border-radius:8px;overflow:hidden;background:#cfc4b4}#stage img{width:100%}#dyed{position:absolute;inset:0;height:100%;filter:url(#dye)}
+#th{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:14px}#th button{padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:none;cursor:pointer;aspect-ratio:1.15;min-height:44px}#th img{width:100%;height:100%;object-fit:cover}#th [aria-pressed=true]{border-color:#7b6440}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+.sum{grid-area:sum;background:var(--sand);border-radius:10px;padding:26px 28px}.sum h2{font:600 18px Inter,sans-serif}.sum dl{margin:18px 0 0}.sum dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:11px 0}.sum dt{color:var(--soft)}.sum dd{margin:0;font-weight:500;overflow-wrap:anywhere;white-space:pre-line}
+#sw{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-3px;margin-right:8px}.tot{border-top:1px solid #cfc5b6;margin-top:12px;padding-top:18px}.tot b{display:block;font-size:30px;font-weight:600;color:var(--green);line-height:1.3}
+form{grid-area:form}form h1{font-size:clamp(32px,4vw,42px)}form>p{color:var(--soft);margin:10px 0 8px}
+fieldset{border:0;margin:0;padding:22px 0;border-bottom:1px solid var(--line)}fieldset:last-of-type{border:0}legend{float:left;width:100%;padding:0;margin-bottom:12px;font-weight:600}legend+*{clear:both}
+legend i{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font:600 14px Inter;align-items:center;justify-content:center;margin-right:10px}
+select,input,textarea{width:100%;min-height:50px;border:1px solid #c9c0b3;border-radius:5px;background:#fff;color:var(--ink);font:16px Inter,sans-serif;padding:10px 14px}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23333' stroke-width='1.600'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:42px}
+#fab{display:flex;flex-wrap:wrap;gap:10px}#fab button{width:58px;height:58px;border-radius:7px;border:1px solid #0002;outline-offset:3px;cursor:pointer;background-image:repeating-linear-gradient(0deg,#ffffff14 0 1px,#0000 1px 3px),repeating-linear-gradient(90deg,#00000014 0 1px,#0000 1px 3px)}#fab [aria-checked=true]{box-shadow:0 0 0 3px var(--ivory),0 0 0 5px #7b6440}
+#fn{margin-top:14px}.d3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.d3 label{font-size:15px}.d3 input{margin-top:6px}input[aria-invalid=true]{border:2px solid #a32c1c}
+#err{color:#a32c1c;font-weight:500;margin-top:8px}.help{display:inline-block;margin-top:12px;color:#1d5a30;font-size:15px}
+.q{display:inline-flex;border:1px solid #c9c0b3;border-radius:5px;overflow:hidden;background:#fff}.q button{width:50px;min-height:50px;border:0;background:var(--sand);font:22px Inter;color:var(--ink);cursor:pointer}.q button:disabled{color:#aaa;cursor:default}.q output{width:58px;display:flex;align-items:center;justify-content:center;font-weight:600}
+textarea{min-height:112px;resize:vertical;display:block}#send{width:100%;padding:14px 18px;gap:16px;line-height:1.35}#send svg{width:32px;height:32px}#send small{display:block;font-size:15px;font-weight:400}.safe{text-align:center;margin-top:12px!important;font-size:15px}
+#copy{width:100%;margin-top:12px;background:none;border:1px solid #9aa596}#copy:hover{background:var(--sand)}
+#mp{display:none}@media(max-width:760px){#mp{display:flex;justify-content:space-between;align-items:baseline;color:var(--ink);margin:0 0 14px}#mp b{font-size:24px;font-weight:600;color:var(--green)}.cz{grid-template-columns:minmax(0,1fr);grid-template-areas:"pic" "form" "sum"}}@media(max-width:420px){.sum{padding:22px 18px}.sum dl div{grid-template-columns:7em minmax(0,1fr)}}
+</style>
+<div class="in"><div class="crumb"><a href="#home">Home</a> &nbsp;›&nbsp; Customize Your Sofa</div>
+<div class="cz">
+<div class="pic"><div id="stage"><img id="base" alt=""><img id="dyed" alt=""></div><div id="th" role="group" aria-label="Models"></div><p class="note">Colour preview. Real fabric may look slightly different.</p></div>
+<form id="f" novalidate><h1>Customize Your Sofa</h1><p>Build your perfect sofa. Your way.</p>
+<fieldset><legend><i>1</i>Choose Your Model</legend><select id="model" aria-label="Model"></select></fieldset>
+<fieldset><legend><i>2</i>Choose Your Fabric</legend><div id="fab" role="radiogroup" aria-label="Fabric"></div><p id="fn">Fabric: <b id="fname"></b></p></fieldset>
+<fieldset><legend><i>3</i>Enter Dimensions (inches)</legend><div class="d3"><label>Width (W)<input id="w" inputmode="numeric" autocomplete="off"></label><label>Depth (D)<input id="d" inputmode="numeric" autocomplete="off"></label><label>Height (H)<input id="h" inputmode="numeric" autocomplete="off"></label></div><p id="err" role="alert" hidden></p><a class="help wa" data-t="Hi Nelokha, I need help choosing the right size.">Need help with size? Chat with us on WhatsApp.</a></fieldset>
+<fieldset><legend><i>4</i>Quantity</legend><div class="q"><button type="button" id="less" aria-label="Decrease quantity">−</button><output id="qty" aria-live="polite">1</output><button type="button" id="more" aria-label="Increase quantity">+</button></div></fieldset>
+<fieldset><legend><i>5</i>Additional Requirements</legend><textarea id="req" maxlength="600" aria-label="Additional requirements" placeholder="Write your special requirements… (eg: storage, cushion type, leg color)"></textarea></fieldset>
+<p id="mp">Estimated price <b id="m-p"></b></p><a id="send" class="btn g"><svg class="i"><use href="#chat"/></svg><span>Send customization on WhatsApp<small>Get a quick quote &amp; delivery details</small></span></a>
+<button type="button" id="copy" class="btn">Copy order details</button><p class="safe">100% Secure &nbsp;•&nbsp; No Spam</p></form>
+<section class="sum"><h2>Your Selection</h2><dl><div><dt>Model</dt><dd id="s-m"></dd></div><div><dt>Fabric</dt><dd><span id="sw"></span><span id="s-f"></span></dd></div><div><dt>W × D × H</dt><dd id="s-d"></dd></div><div><dt>Quantity</dt><dd id="s-q"></dd></div><div><dt>Requirements</dt><dd id="s-r"></dd></div></dl><div class="tot">Estimated Price<b id="s-p"></b><p class="note" id="s-n"></p></div></section>
+</div></div></main>
+
+<style>
+footer{background:#141c18;color:#dfe4df}footer .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1.4fr);gap:36px;padding-block:52px 28px}
+footer .logo{display:inline-block;color:#fff;margin-bottom:16px}footer h2{font:600 17px Inter,sans-serif;color:#fff;margin-bottom:10px}footer li a{display:inline-block;padding:7px 0;text-decoration:none}footer li a:hover{text-decoration:underline}footer ul{list-style:none;margin:0;padding:0}footer .btn{margin-top:16px}.end{grid-column:1/-1;border-top:1px solid #ffffff24;padding-top:20px;font-size:14px}
+@media(max-width:700px){footer .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact"><div class="in"><div><a class="logo" href="#home">NELOKHA<small>FURNITURE</small></a><p>Custom-made sofas and furniture, crafted for your space.</p></div>
+<div><h2>Explore</h2><ul><li><a href="#shop">Shop</a></li><li><a href="#your-sofa">Customize</a></li><li><a href="#about">About Us</a></li></ul></div>
+<div><h2>Contact</h2><p>Questions about a size, a fabric or an order? Message us and we'll help. We deliver across Kerala.</p><p style="margin-top:12px"><a href="tel:+917510260658">+91 75102 60658</a></p><a class="btn wa">Chat on WhatsApp</a></div>
+<p class="end">© 2026 Nelokha Furniture</p></div></footer>
+
+<script>
+{
+/* ===== EDIT THESE ===== */
+// WhatsApp number with country code, digits only, e.g. '91' + the 10-digit number.
+const WHATSAPP = '917510260658';
+// price = starting price in rupees; size = standard width, depth, height in inches; fabric = position in FABRICS (first is 0)
+const MODELS = [
+ {name:'Modern 3 Seater', price:24999, size:[84,36,34], img:'p1', fabric:0},
+ {name:'L-Shape Comfort', price:39999, size:[96,60,34], img:'p2', big:'room', fabric:0},
+ {name:'Luxury Deep Sofa', price:29999, size:[88,42,32], img:'p3', fabric:5},
+ {name:'Lounge Chair', price:12999, size:[30,32,33], img:'p4', fabric:0},
+ {name:'Custom Sectional', price:49999, size:[110,84,33], img:'p5', fabric:2},
+ {name:'Classic 3+2 Set', price:34999, size:[78,34,40], img:'p6', fabric:0}];
+const FABRICS = [['Beige Linen','#cdb798'],['Walnut Brown','#5f4634'],['Stone Grey','#958d85'],['Charcoal','#47474a'],['Midnight Navy','#1d2c4a'],['Forest Green','#3b4d35'],['Terracotta','#a85c3e'],['Ivory','#e6dccb']];
+const LIMIT = [[20,240],[20,140],[20,60]];
+/* ====================== */
+const $=i=>document.getElementById(i), all=s=>[...document.querySelectorAll(s)], inr=n=>'₹'+n.toLocaleString('en-IN');
+const link=t=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t);
+let s={m:1,f:0,dim:['96','60','34'],q:1,r:''};
+const dims=['w','d','h'];
+
+all('.wa').forEach(a=>{a.href=link(a.dataset.t||'Hi Nelokha, I would like to know more about your furniture.');a.target='_blank';a.rel='noopener'});
+$('send').target='_blank';$('send').rel='noopener';
+$('grid').innerHTML=MODELS.map((m,i)=>`<a class="card" href="#your-sofa" data-m="${i}"><img src="img/${m.img}.jpg" alt="${m.name}"><div><h3>${m.name}</h3><p>Starting from <b>${inr(m.price)}</b></p><span>Customize →</span></div></a>`).join('');
+$('th').innerHTML=MODELS.map((m,i)=>`<button type="button" data-m="${i}" aria-label="${m.name}"><img src="img/${m.img}.jpg" alt=""></button>`).join('');
+$('model').innerHTML=MODELS.map((m,i)=>`<option value="${i}">${m.name}</option>`).join('');
+$('fab').innerHTML=FABRICS.map((f,i)=>`<button type="button" role="radio" data-f="${i}" aria-label="${f[0]}" title="${f[0]}" style="background-color:${f[1]}"></button>`).join('');
+
+const bad=()=>s.dim.map((v,i)=>!/^\d+(\.\d+)?$/.test(v.trim())||+v<LIMIT[i][0]||+v>LIMIT[i][1]);
+const size=()=>s.dim.map(v=>v.trim()).join(' × ')+' in';
+function order(){
+ const m=MODELS[s.m],std=s.dim.every((v,i)=>+v===m.size[i]),[w,d,h]=s.dim.map(v=>v.trim());
+ return ['Hi Nelokha, I would like to order this customization:','',
+  `*1. Model:* ${m.name}`,
+  `*2. Fabric:* ${FABRICS[s.f][0]}`,
+  `*3. Dimensions:* ${std?'Standard size':'Custom size'}`,`Width: ${w} in`,`Depth: ${d} in`,`Height: ${h} in`,
+  `*4. Quantity:* ${s.q}`,
+  `*5. Additional requirements:* ${s.r.trim()||'None'}`,'',
+  `*Estimated price:* ${inr(m.price*s.q)}${s.q>1?` (${s.q} × ${inr(m.price)})`:''}`,
+  std?'Please confirm the final price and delivery details.':`This estimate is for the standard size (${m.size.join(' × ')} in). Please confirm the price for my size and delivery details.`].join('\n')}
+function draw(){
+ const m=MODELS[s.m],[fn,hex]=FABRICS[s.f],big=m.big||m.img,b=bad(),wrong=b.includes(true);
+ if($('base').dataset.k!==big){$('base').dataset.k=big;$('base').src=`img/${big}.jpg`;$('dyed').src=`img/${big}-dye.webp`}
+ $('base').alt=`${m.name} in ${fn}`;
+ const c=[1,3,5].map(i=>(parseInt(hex.slice(i,i+2),16)/182).toFixed(3));
+ $('mx').setAttribute('values',`${c[0]} 0 0 0 0 0 ${c[1]} 0 0 0 0 0 ${c[2]} 0 0 0 0 0 1 0`);
+ // a fresh filter reference makes every browser repaint the photo
+ $('dyed').style.filter='none';void $('dyed').offsetWidth;$('dyed').style.filter='';
+ $('model').value=s.m;all('#th button').forEach((e,i)=>e.setAttribute('aria-pressed',i===s.m));
+ all('#fab button').forEach((e,i)=>{e.setAttribute('aria-checked',i===s.f);e.tabIndex=i===s.f?0:-1});
+ dims.forEach((k,i)=>{if($(k).value!==s.dim[i])$(k).value=s.dim[i];$(k).setAttribute('aria-invalid',b[i])});
+ $('err').hidden=!wrong;const j=b.indexOf(true);if(wrong)$('err').textContent=`${['Width','Depth','Height'][j]} should be ${LIMIT[j][0]} to ${LIMIT[j][1]} inches.`;
+ if($('req').value!==s.r)$('req').value=s.r;
+ $('qty').textContent=s.q;$('less').disabled=s.q<2;$('more').disabled=s.q>19;
+ $('fname').textContent=$('s-f').textContent=fn;$('sw').style.background=hex;$('s-m').textContent=m.name;$('s-d').textContent=wrong?'Check dimensions':size();$('s-q').textContent=s.q;$('s-r').textContent=s.r.trim()||'–';$('m-p').textContent=$('s-p').textContent=inr(m.price*s.q);
+ const std=s.dim.every((v,i)=>+v===m.size[i]);
+ $('s-n').textContent=std?'Final price may vary after size confirmation.':`Based on the standard ${m.size.join(' × ')} in. We'll confirm the price for your size.`;
+ $('send').href=link(order());
+}
+const pick=i=>{const m=MODELS[i];s={...s,m:i,f:m.fabric,dim:m.size.map(String)};draw()};
+document.addEventListener('click',e=>{const c=e.target.closest('[data-m]');if(c)pick(+c.dataset.m);const f=e.target.closest('[data-f]');if(f){s.f=+f.dataset.f;draw()}
+ if(!e.target.closest('#menu')){$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)}
+ const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route()}});
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('fab').onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();s.f=(s.f+d+FABRICS.length)%FABRICS.length;draw();all('#fab button')[s.f].focus()};
+$('model').onchange=e=>pick(+e.target.value);
+dims.forEach((k,i)=>$(k).oninput=e=>{s.dim[i]=e.target.value;draw()});
+$('req').oninput=e=>{s.r=e.target.value;draw()};
+$('less').onclick=()=>{s.q--;draw()};$('more').onclick=()=>{s.q++;draw()};
+$('f').onsubmit=e=>e.preventDefault();
+$('send').onclick=e=>{const j=bad().indexOf(true);if(j>=0){e.preventDefault();$(dims[j]).focus()}};
+$('copy').onclick=async()=>{const j=bad().indexOf(true);if(j>=0)return $(dims[j]).focus();let ok=1;try{await navigator.clipboard.writeText(order())}catch{ok=0}$('copy').textContent=ok?'Copied':'Could not copy. Use the WhatsApp button.';setTimeout(()=>$('copy').textContent='Copy order details',2500)};
+function route(){const h=location.hash.slice(1),z=h==='your-sofa';$('v-home').hidden=z;$('v-sofa').hidden=!z;document.body.className=z?'shop':'home';
+ const t=h&&!z&&h!=='home'&&$(h);if(t)t.scrollIntoView();else scrollTo({top:0,behavior:'instant'})}
+addEventListener('hashchange',route);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>s);
+const start=d=>{if(d?.dim)s={...s,...d};draw();route()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
